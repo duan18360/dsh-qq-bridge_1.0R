@@ -1,0 +1,33 @@
+# 依赖与构建缓存
+node_modules/
+*.tsbuildinfo
+
+# 运行时数据 / 私有配置 / 凭据（绝不提交）
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.*
+data/
+runtime/
+backups/
+logs/
+*.log
+*.bak
+*.tmp
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite*
+cache/
+.cache/
+sticker-cache/
+personal-registry*.json
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
